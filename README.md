@@ -3,7 +3,8 @@
 Repositori kode untuk Tugas Besar Data Mining (Teknik Komputer, Universitas Negeri Makassar).
 
 - **Kelompok 02/ Kelas:SC-C 24**
-- **Penulis:** Irgadiel Pabisa, Muhammad Ali Asfar, Nur Amalia, Dewi Fatmarani Surianto, Muhammad Fadhlullah Khalilullah Taqwal Qulub
+- **Penulis:** Irgadiel Pabisa, Muhammad Ali Asfar, Nur Amalia
+- **Pembimbing:** Dewi Fatmarani Surianto, Muhammad Fadhlullah Khalilullah Taqwal Qulub
 - **Tugas:** Association Rule Mining (Apriori dan FP-Growth)
 
 ## 1. Deskripsi
@@ -76,8 +77,8 @@ Setiap pasangan _baseline_–usulan memakai algoritma dan _minimum support_ yang
 | numpy              | 2.5.2                           |
 | mlxtend            | 0.25.0                          |
 | nltk               | 3.10.3                          |
-| scikit-learn       | (versi terbaru yang kompatibel) |
-| matplotlib         | (versi terbaru yang kompatibel) |
+| scikit-learn       | 1.9.0                           |
+| matplotlib         | 3.11.1                          |
 | jupyter / notebook | (versi terbaru yang kompatibel) |
 
 - Korpus NLTK `wordnet` dan `omw-1.4` diunduh otomatis saat sel pertama dijalankan (perlu koneksi internet pada run pertama).
@@ -89,8 +90,8 @@ pandas==3.0.5
 numpy==2.5.2
 mlxtend==0.25.0
 nltk==3.10.3
-scikit-learn
-matplotlib
+scikit-learn==1.9.0
+matplotlib==3.11.1
 notebook
 ```
 
